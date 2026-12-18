@@ -1,0 +1,11 @@
+# never commit vaults or build output
+*.klv
+*.klv.bak
+*.klv.tmp
+build/
+dist/
+release/
+.venv/
+__pycache__/
+*.xlsx
+*.kltransfer

@@ -1,0 +1,13 @@
+# Version ranges, not exact versions: pip picks the newest release that fits the Python
+# (3.11 or newer) and the operating system on the build computer. Older Macs (macOS 13 and
+# earlier) automatically get an older Qt that still supports them.
+PySide6-Essentials>=6.8.1,<6.13
+cryptography>=44.0.0,<52
+# Windows Hello (fingerprint / face) - Windows only
+winrt-runtime>=4.2.1,<5; sys_platform == "win32"
+winrt-Windows.Foundation>=4!10.0.28000.2957,<5!0; sys_platform == "win32"
+winrt-Windows.Security.Credentials>=4!10.0.28000.2957,<5!0; sys_platform == "win32"
+winrt-Windows.Storage.Streams>=4!10.0.28000.2957,<5!0; sys_platform == "win32"
+# Touch ID - Mac only
+pyobjc-framework-LocalAuthentication>=13.1,<14; sys_platform == "darwin"
+pyobjc-framework-Security>=13.1,<14; sys_platform == "darwin"
