@@ -17,6 +17,19 @@ The name is short for **Harpocrates**, the Greek god of silence, secrecy and con
 
 > HARPO was called **KeyLocker** up to version 3.5.5. See [Upgrading from KeyLocker](#upgrading-from-keylocker).
 
+![HARPO main screen](docs/images/main-dashboard.png)
+
+| Fingerprint / face unlock | Find where a module runs |
+|---|---|
+| ![Fingerprint unlock](docs/images/fingerprint-unlock.png) | ![Search](docs/images/search.png) |
+
+*Screenshots use made-up example data.*
+
+## Documentation
+
+- **[Functional PRD and user guide (PDF)](docs/HARPO-3.6.0-Functional-PRD.pdf)**: requirements with IDs, security principles, and a step-by-step guide with screenshots for Windows and Mac.
+- This README: installing, sharing with colleagues, everyday use and building from source.
+
 ---
 
 ## Installing
@@ -55,6 +68,12 @@ open /Applications/HARPO.app
 Enter your Mac login password when asked; nothing is shown while you type it. After this, HARPO opens normally from Launchpad.
 
 Share the `.dmg` file itself. Never send the `HARPO.app` folder through Windows or a zip made on Windows, because that damages it.
+
+### Sharing HARPO with a colleague
+1. Send them the link to this repository's **Releases** page, or the `.exe` / `.dmg` file itself (Drive, Teams, Slack or AirDrop; email often blocks these files).
+2. They follow the **Windows** or **Mac** steps above.
+3. They create **their own** master password. Each person has their own vault; HARPO has no shared server.
+4. To give them your servers and apps, use **Handing over projects** below. Never send your vault file or your master password.
 
 ---
 
