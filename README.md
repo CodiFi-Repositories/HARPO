@@ -15,8 +15,6 @@ The name is short for **Harpocrates**, the Greek god of silence, secrecy and con
 - **Notes and modules as bullet points:** press Enter for a new point.
 - **Delete a whole project:** right-click it in the left panel → **Delete project…**, type its name, then confirm with the master password or fingerprint / face.
 
-> HARPO was called **KeyLocker** up to version 3.5.5. See [Upgrading from KeyLocker](#upgrading-from-keylocker).
-
 ![HARPO main screen](docs/images/main-dashboard.png)
 
 | Fingerprint / face unlock | Find where a module runs |
@@ -108,10 +106,6 @@ Automatic copies in the same folder:
 - `servers.klv.bak`: the version before your last change.
 - `backups/servers-YYYY-MM-DD.klv`: one per day, newest 5 kept.
 
-### Upgrading from KeyLocker
-On its first start, HARPO **copies** the old KeyLocker data folder (`%APPDATA%\KeyLocker` or `~/Library/Application Support/KeyLocker`) to the new HARPO folder. That includes your vault, backups, settings and fingerprint setup. Sign in with your existing master password.
-
-The old folder is left untouched as an extra backup. Delete it yourself once HARPO works. HARPO and KeyLocker 3.5.x can still exchange `.kltransfer` files.
 
 ---
 
